@@ -20,11 +20,11 @@ This project is a small API integration application built as part of the Assignm
 
 ## Endpoints Used
 
-| Purpose                  | Endpoint                                            |
-|--------------------------------------------------------------------------------|
-| Fetch user details       | `GET https://api.github.com/users/{username}`       |
-| List user repositories   | `GET https://api.github.com/users/{username}/repos` |
-| Fetch detailed repo info | `GET https://api.github.com/repos/{owner}/{repo}`   |
+| Purpose                  | Endpoint                                             |
+|-------------------------------------------------------------------------------- |
+| Fetch user details       | `GET https://api.github.com/users/{username}`        |
+| List user repositories   | `GET https://api.github.com/users/{username}/repos`  |
+| Fetch detailed repo info | `GET https://api.github.com/repos/{owner}/{repo}`    |
 
 ---
 
