@@ -159,6 +159,8 @@ README.md         - Documentation
 cache.json        - Auto-created cache file
 ```
 
+<img width="1903" height="875" alt="image" src="https://github.com/user-attachments/assets/4cfe2da9-867c-4d5e-bbe6-55383d707754" />
+
 ---
 
 ## Assumptions
